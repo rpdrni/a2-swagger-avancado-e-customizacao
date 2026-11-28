@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portal de documentação interativa da SocialConnect API">
+  <title>SocialConnect API — Portal do Desenvolvedor</title>
+  <link rel="icon" type="image/svg+xml" href="/documentacao/favicon.svg">
+  <link rel="stylesheet" href="/swagger-ui/swagger-ui.css"><link rel="stylesheet" href="/socialconnect-theme.css">
+</head>
+<body>
+  <a class="skip-link" href="#api-reference">Ir para a documentação da API</a>
+  <div class="portal-shell">
+    <aside class="portal-sidebar" id="portal-sidebar" aria-label="Navegação da documentação">
+      <div class="sidebar-brand"><div class="brand-mark" aria-hidden="true">SC</div><div><strong>SocialConnect</strong><span>Documentação da API</span></div></div>
+      <nav class="sidebar-nav">
+        <p class="nav-label">Começar</p>
+        <a class="nav-link is-active" href="#overview" data-section-link="overview"><span class="nav-icon" aria-hidden="true">⌂</span>Visão geral</a>
+        <p class="nav-label">Beneficiários</p>
+        <a class="nav-link endpoint-link" href="#api-reference" data-operation-id="listarBeneficiarios"><span class="method-dot method-get">GET</span>Listar beneficiários</a>
+        <a class="nav-link endpoint-link" href="#api-reference" data-operation-id="buscarBeneficiarioPorId"><span class="method-dot method-get">GET</span>Buscar por ID</a>
+        <a class="nav-link endpoint-link" href="#api-reference" data-operation-id="cadastrarBeneficiario"><span class="method-dot method-post">POST</span>Cadastrar</a>
+        <a class="nav-link endpoint-link" href="#api-reference" data-operation-id="substituirBeneficiario"><span class="method-dot method-put">PUT</span>Substituir</a>
+        <a class="nav-link endpoint-link" href="#api-reference" data-operation-id="atualizarParcialmenteBeneficiario"><span class="method-dot method-patch">PATCH</span>Atualizar parcialmente</a>
+        <a class="nav-link endpoint-link" href="#api-reference" data-operation-id="excluirBeneficiario"><span class="method-dot method-delete">DELETE</span>Excluir</a>
+        <p class="nav-label">Recursos</p>
+        <a class="nav-link" href="#models-section" data-section-link="models-section"><span class="nav-icon" aria-hidden="true">{ }</span>Modelos de dados</a>
+        <a class="nav-link" href="#examples" data-section-link="examples"><span class="nav-icon" aria-hidden="true">&lt;/&gt;</span>Exemplos JSON</a>
+        <a class="nav-link" href="#openapi-contract" data-section-link="openapi-contract"><span class="nav-icon" aria-hidden="true">OAS</span>Contrato OpenAPI</a>
+        <a class="nav-link" href="#sdk" data-section-link="sdk"><span class="nav-icon" aria-hidden="true">TS</span>Geração de SDK</a>
+      </nav>
+      <div class="sidebar-footer"><span class="sidebar-status-dot" aria-hidden="true"></span>Ambiente de desenvolvimento</div>
+    </aside>
+    <button class="sidebar-backdrop" type="button" aria-label="Fechar menu"></button>
+    <main class="portal-main">
+      <header class="portal-header">
+        <button class="menu-toggle" type="button" aria-controls="portal-sidebar" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+        <div class="header-title"><span class="eyebrow">Portal do Desenvolvedor</span><strong>SocialConnect API</strong></div>
+        <div class="header-actions"><span class="environment-chip"><span aria-hidden="true"></span>Desenvolvimento</span><span class="version-chip">v1.0.0</span><a class="contract-link" href="/v3/api-docs/beneficiarios" target="_blank" rel="noopener">OpenAPI JSON <span aria-hidden="true">↗</span></a></div>
+      </header>
+      <section class="portal-hero portal-target" id="overview" aria-labelledby="portal-title">
+        <div class="hero-copy"><span class="hero-kicker">Plataforma SocialConnect</span><h1 id="portal-title">SocialConnect API</h1><p class="hero-subtitle">Documentação Interativa de Beneficiários</p><p class="hero-description">Explore, teste e integre os endpoints de gerenciamento de beneficiários da SocialConnect API por meio de uma documentação interativa baseada em OpenAPI.</p><div class="hero-actions"><a class="primary-action" href="#api-reference">Explorar endpoints</a><a class="secondary-action" href="#openapi-contract">Ver contrato OpenAPI</a></div></div>
+        <div class="hero-code" aria-label="Exemplo de endpoint"><div class="code-window-bar"><span></span><span></span><span></span><small>Requisição HTTP</small></div><pre><code><span class="code-method">GET</span> /api/v1/beneficiarios?page=0&amp;size=10
+
+<span class="code-comment"># Resposta: HTTP 200</span>
+{
+  <span class="code-key">"content"</span>: [...],
+  <span class="code-key">"totalElements"</span>: <span class="code-number">1</span>,
+  <span class="code-key">"totalPages"</span>: <span class="code-number">1</span>
+}</code></pre></div>
+      </section>
+      <section class="metrics-grid" aria-label="Características da documentação">
+        <article class="metric-card"><span class="metric-icon operations-icon">6</span><div><strong>6 operações REST</strong><p>Fluxo completo de Beneficiários</p></div></article>
+        <article class="metric-card"><span class="metric-icon spec-icon">OAS</span><div><strong>OpenAPI 3.1</strong><p>Contrato gerado pelo Springdoc</p></div></article>
+        <article class="metric-card"><span class="metric-icon json-icon">{ }</span><div><strong>Exemplos JSON</strong><p>Requisições e respostas reais</p></div></article>
+        <article class="metric-card"><span class="metric-icon sdk-icon">TS</span><div><strong>SDK TypeScript</strong><p>Cliente Axios gerado automaticamente</p></div></article>
+      </section>
+      <section class="api-section portal-target" id="api-reference" aria-labelledby="api-reference-title">
+        <div class="section-heading"><div><span class="section-kicker">Referência interativa</span><h2 id="api-reference-title">Endpoints de Beneficiários</h2><p>Expanda uma operação, preencha os parâmetros e use <strong>Testar requisição</strong> para executar chamadas reais.</p></div><span class="interactive-badge"><span></span>Interativo</span></div>
+        <div id="swagger-ui" aria-live="polite"></div>
+      </section>
+      <section class="content-panel portal-target" id="models-section" aria-labelledby="models-title">
+        <div class="section-heading"><div><span class="section-kicker">Contrato de dados</span><h2 id="models-title">Modelos de dados</h2><p>Consulte atributos, tipos, descrições e validações dos objetos utilizados pelas operações de Beneficiários.</p></div></div>
+        <div id="models-container" class="swagger-models-host" aria-live="polite"><p class="loading-message">Carregando modelos do contrato…</p></div>
+      </section>
+      <section class="content-panel portal-target" id="examples" aria-labelledby="examples-title">
+        <div class="section-heading"><div><span class="section-kicker">Requisições e respostas</span><h2 id="examples-title">Exemplos JSON</h2><p>Exemplos extraídos diretamente do contrato OpenAPI de Beneficiários.</p></div></div>
+        <div id="examples-grid" class="examples-grid" aria-live="polite"><p class="loading-message">Carregando exemplos do contrato…</p></div>
+      </section>
+      <section class="content-panel portal-target" id="openapi-contract" aria-labelledby="contract-title">
+        <div class="section-heading contract-heading"><div><span class="section-kicker">Fonte do contrato</span><h2 id="contract-title">Contrato OpenAPI</h2><p>Descrição legível por pessoas e ferramentas das operações, parâmetros, schemas e respostas da API.</p></div><div class="panel-actions"><button type="button" class="outline-button" id="copy-contract">Copiar contrato</button><button type="button" class="outline-button" id="download-contract">Baixar JSON</button><a class="primary-small-button" href="/v3/api-docs/beneficiarios" target="_blank" rel="noopener">Abrir JSON bruto</a></div></div>
+        <dl class="contract-metadata"><div><dt>Especificação</dt><dd id="oas-version">—</dd></div><div><dt>Versão da API</dt><dd id="api-version">—</dd></div><div><dt>Formato</dt><dd>JSON</dd></div><div><dt>Operações</dt><dd id="operation-count">—</dd></div><div class="metadata-wide"><dt>Endereço</dt><dd><code>/v3/api-docs/beneficiarios</code></dd></div></dl>
+        <div class="contract-viewer"><pre id="contract-json" tabindex="0"><code>Carregando contrato OpenAPI…</code></pre></div><p class="contract-error" id="contract-error" role="alert" hidden></p>
+      </section>
+      <section class="sdk-panel sdk-expanded portal-target" id="sdk" aria-labelledby="sdk-title">
+        <div class="sdk-copy"><span class="section-kicker">Integração do Front-end</span><h2 id="sdk-title">Geração de SDK TypeScript</h2><p>Um SDK reúne classes e métodos tipados para consumir a API. O OpenAPI Generator lê o contrato e cria automaticamente o cliente Axios usado pelo Front-end React.</p><p>Regere o SDK sempre que houver uma mudança relevante no contrato para manter tipos e operações sincronizados.</p></div>
+        <div class="sdk-flow"><span>Contrato OpenAPI</span><b>→</b><span>OpenAPI Generator</span><b>→</b><span>SDK TypeScript</span><b>→</b><span>Front-end React</span></div>
+        <div class="sdk-columns"><div><h3>Comandos</h3><div class="command-box"><code>cd frontend/sdk-demo<br>npm install<br>npm run generate<br>npm run typecheck<br>npm run demo</code><button class="copy-button" type="button" data-copy-target="sdk-commands">Copiar</button><textarea id="sdk-commands" hidden>cd frontend/sdk-demo&#10;npm install&#10;npm run generate&#10;npm run typecheck&#10;npm run demo</textarea></div><ul class="sdk-command-guide"><li><code>npm install</code><span>Instala o OpenAPI Generator, TypeScript e Axios declarados pelo mini-laboratório.</span></li><li><code>npm run generate</code><span>Gera o cliente Axios usando o contrato exclusivo de Beneficiários.</span></li><li><code>npm run typecheck</code><span>Verifica os tipos do cliente gerado e do exemplo sem emitir arquivos.</span></li><li><code>npm run demo</code><span>Compila e executa a listagem contra a API local em <code>http://localhost:8080</code>.</span></li></ul><p class="powershell-note">No PowerShell com scripts bloqueados, utilize <code>npm.cmd</code> no lugar de <code>npm</code>.</p></div><div><h3>Listagem com o cliente gerado</h3><div class="code-card"><button class="copy-button" type="button" data-copy-target="sdk-example">Copiar</button><pre id="sdk-example"><code>import { isAxiosError } from 'axios'
+import { BeneficiriosApi, Configuration } from './generated/index.js'
+
+const configuracao = new Configuration({
+  basePath: 'http://localhost:8080',
+  baseOptions: { timeout: 10_000 },
+})
+
+async function executarDemonstracao(): Promise&lt;void&gt; {
+  const beneficiarios = new BeneficiriosApi(configuracao)
+
+  try {
+    const resposta = await beneficiarios.listarBeneficiarios({
+      page: 0,
+      size: 10,
+      sort: ['nome,asc'],
+    })
+
+    console.log(`Status HTTP: ${resposta.status}`)
+    console.log(JSON.stringify(resposta.data.content ?? [], null, 2))
+  } catch (erro: unknown) {
+    if (isAxiosError(erro)) {
+      console.error(erro.response?.data ?? erro.message)
+    }
+    throw erro
+  }
+}
+
+void executarDemonstracao()</code></pre></div></div></div>
+      </section>
+      <footer class="portal-footer"><span>SocialConnect API · Documentação acadêmica</span><a href="/swagger-ui.html">Abrir Swagger UI original</a></footer>
+    </main>
+  </div>
+  <script src="/swagger-ui/swagger-ui-bundle.js"></script><script src="/swagger-ui/swagger-ui-standalone-preset.js"></script><script src="/documentacao/documentation-portal.js"></script>
+</body>
+</html>

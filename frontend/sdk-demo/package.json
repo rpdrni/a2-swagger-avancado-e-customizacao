@@ -1,0 +1,18 @@
+{
+  "name": "socialconnect-sdk-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "generate": "openapi-generator-cli generate -i http://localhost:8080/v3/api-docs/beneficiarios -g typescript-axios -o generated --additional-properties=useSingleRequestParameter=true,npmName=@socialconnect/api-client,npmVersion=1.0.0,supportsES6=true",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsc --outDir dist --noEmit false && node dist/demo.js"
+  },
+  "devDependencies": {
+    "@openapitools/openapi-generator-cli": "^2.25.2",
+    "typescript": "~6.0.2"
+  },
+  "dependencies": {
+    "axios": "^1.20.0"
+  }
+}

@@ -1,0 +1,6 @@
+backend/target/
+frontend/nome_modules/
+frontend/sdk-demo/nome_modules
+frontend/sdk0demo/gererated
+.idea/
+*.iml

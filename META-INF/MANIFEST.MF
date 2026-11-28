@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Bundle-Description: WebJar for Swagger UI
+Bundle-License: Apache-2.0
+Bundle-SymbolicName: org.webjars.swagger-ui
+Bundle-Name: Swagger UI
+Bundle-Version: 5.32.14
+Bundle-ManifestVersion: 2
+Build-Jdk-Spec: 1.8
+Created-By: webjars.org
